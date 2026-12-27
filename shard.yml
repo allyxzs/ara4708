@@ -1,0 +1,10 @@
+name: ara4708
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Dramaturgy Guide — Interactive dramaturgy guide with educational guidance, myths and truths and FAQs (ARA 4708, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara4708:
+    main: src/main.cr
